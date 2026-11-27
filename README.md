@@ -1,5 +1,9 @@
 # Lint Utils
 
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and the repository is archived.
+> It has been superseded by [unref](https://github.com/Apakottur/unref) — an extremely fast Python unused code finder written in Rust.
+
 The humble linter package
 
 ## Installation

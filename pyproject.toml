@@ -7,7 +7,7 @@ dependencies = [
   "msgspec>=0.19.0",
   "toml>=0.10.2",
 ]
-description = "The humble linter package"
+description = "Deprecated linter package, superseded by unref"
 license = {text = "MIT"}
 name = "lint-utils"
 readme = "README.md"
